@@ -61,6 +61,11 @@ The workflow is designed to:
 
 **Task Reminders:** Follow-up task creation and tracking.
 
+### Actual n8n Workflow
+
+![DealRescue AI n8n Workflow](screenshotsdealrescue-workflow.png)
+
+
 ## 5. Technologies
 
 | Category | Tools |
